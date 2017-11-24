@@ -23,5 +23,5 @@ Some of the advantatges of a naming convention are:
 ## Current version
 v1.0.0
 
-##Developers
+## Developers
 Miquel Rius Carmona - mrius.carmona@gmail.com
